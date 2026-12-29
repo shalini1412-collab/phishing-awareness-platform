@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PhishCheck</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><h1>PhishCheck</h1><p>Stop. Read the address. Then decide.</p></header>
+<main>
+<section><h2>Check a link</h2>
+  <input id="url" placeholder="http://sbi-verify-login.example.com" aria-label="Link">
+  <button id="urlBtn">Check link</button><div id="urlOut" aria-live="polite"></div></section>
+<section><h2>Check an email</h2>
+  <textarea id="email" rows="5" aria-label="Email text" placeholder="Dear customer, your account is blocked. Click here immediately."></textarea>
+  <button id="emailBtn">Check email</button><div id="emailOut" aria-live="polite"></div></section>
+<section><h2>Spot the phish quiz</h2>
+  <input id="name" maxlength="30" placeholder="Your name" aria-label="Your name">
+  <div id="quiz"></div><button id="quizBtn">Submit answers</button><div id="quizOut" aria-live="polite"></div></section>
+<section><h2>Recent results</h2><ul id="results"></ul></section>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
